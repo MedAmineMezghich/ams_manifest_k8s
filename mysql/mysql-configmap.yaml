@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: db-cm
+data:
+ db-name: amsdbrest2024
+
+ 
+
+
