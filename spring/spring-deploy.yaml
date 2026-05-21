@@ -16,16 +16,9 @@ spec:
     spec:
       containers:
       - name: spring-app
-        image: saria15/amsrest2024
-        resources:
-          limits:
-            memory: "800Mi"
-            cpu: "1"
-          requests:
-            memory: "600Mi"
-            cpu: "0.5"
+        image: aminesip/amsbackend2026:v2
         ports:
-        - containerPort: 8080
+        - containerPort: 8081
         env:
         - name: MYSQL_USER 
           valueFrom:
@@ -49,7 +42,6 @@ spec:
               key: db-name
 
 
-
 ---
 
 apiVersion: v1
@@ -65,9 +57,5 @@ spec:
       port: 8080
       targetPort: 8080
       nodePort: 30150
-
-      
-  
-
 
 
